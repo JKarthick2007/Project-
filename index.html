@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Untitled</title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!doctype html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="utf-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="description" content="Digital Portfolio — Project showcase with problem statement, overview, users, tools, features, results, and more." />
+
+  <meta name="theme-color" content="#0ea5e9" />
+
+  <title>My Project Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+
+</head>
+
+<body data-theme="light">
+
+  <!-- Skip link for accessibility -->
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+
+    <div class="container header-inner">
+
+      <a class="brand" href="#home" aria-label="Homepage">
+
+        <span class="brand-mark" aria-hidden="true">◆</span>
+
+        <span class="brand-text">Digital Portfolio</span>
+
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+
+        <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="navMenu">
+
+          <span class="menu-icon" aria-hidden="true"></span>
+
+          <span class="sr-only">Open menu</span>
+
+        </button>
+
+        <ul id="navMenu" class="nav-menu">
+
+          <li><a href="#home">Home</a></li>
+
+          <li><a href="#overview">Overview</a></li>
+
+          <li><a href="#problem">Problem</a></li>
+
+          <li><a href="#users">End Users</a></li>
+
+          <li><a href="#tools">Tools & Tech</a></li>
+
+          <li><a href="#design">Design & Layout</a></li>
+
+          <li><a href="#features">Features</a></li>
+
+          <li><a href="#results">Results</a></li>
+
+          <li><a href="#conclusion">Conclusion</a></li>
+
+          <li><a href="#contact">Contact</a></li>
+
+        </ul>
+
+        <button id="themeToggle" class="theme-toggle" aria-pressed="false" title="Toggle dark mode">
+
+          <span class="sr-only">Toggle theme</span>☾
+
+        </button>
+
+      </nav>
+
+    </div>
+
+  </header>
+
+  <main id="main">
+
+    <!-- HERO / HOME -->
+
+    <section id="home" class="section hero">
+
+      <div class="container grid-2">
+
+        <div class="hero-copy">
+
+          <p class="eyebrow">Student Portfolio</p>
+
+          <h1 class="headline">Project Title: <span class="accent">Your Awesome Project</span></h1>
+
+          <p class="lead">
+
+            Brief one-liner about what your project does and why it matters.
+
+          </p>
+
+          <ul class="meta">
+
+            <li><strong>Student:</strong> Your Name</li>
+
+            <li><strong>Register No / NMID:</strong> 123456 / NMID-001</li>
+
+            <li><strong>Department:</strong> CSE</li>
+
+            <li><strong>College/University:</strong> Your College Name</li>
+
+          </ul>
+
+          <div class="cta-row">
+
+            <a class="btn primary" href="#overview">Explore Overview</a>
+
+            <a class="btn ghost" href="#contact">GitHub & Contact</a>
+
+          </div>
+
+        </div>
+
+        <figure class="hero-media">
+
+          <div class="card media-card" aria-label="Project preview image">
+
+            <!-- Replace with your project cover image -->
+
+            <img src="https://picsum.photos/seed/portfolio-cover/960/600" alt="Project cover preview" />
+
+          </div>
+
+        </figure>
+
+      </div>
+
+    </section>
+
+    <!-- OVERVIEW -->
+
+    <section id="overview" class="section">
+
+      <div class="container">
+
+        <h2>Project Overview</h2>
+
+        <p>
+
+          Summarize your project in 4–6 lines. Include the core objective, approach, and what
+
+          makes it unique. Mention the stack and any constraints or assumptions.
+
+        </p>
+
+        <div class="stats">
+
+          <div class="stat">
+
+            <span class="stat-value" data-count="98">0</span>
+
+            <span class="stat-label">% Accuracy</span>
+
+          </div>
+
+          <div class="stat">
+
+            <span class="stat-value" data-count="1200">0</span>
+
+            <span class="stat-label">Active Users</span>
+
+          </div>
+
+          <div class="stat">
+
+            <span class="stat-value" data-count="3">0</span>
+
+            <span class="stat-label">Deployments</span>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- PROBLEM STATEMENT -->
+
+    <section id="problem" class="section alt">
+
+      <div class="container grid-2">
+
+        <div>
+
+          <h2>Problem Statement</h2>
+
+          <p>
+
+            Clearly define the problem your project solves. Who is affected, and how big is the
+
+            impact? Back it up with brief data or references (if any).
+
+          </p>
+
+          <ul class="checklist">
+
+            <li>Current pain points and gaps</li>
+
+            <li>Constraints and risks</li>
+
+            <li>Expected outcomes</li>
+
+          </ul>
+
+        </div>
+
+        <figure class="media-card">
+
+          <img src="https://picsum.photos/seed/problem/800/600" alt="Illustrative graphic of the problem domain" />
+
+        </figure>
+
+      </div>
+
+    </section>
+
+    <!-- END USERS -->
+
+    <section id="users" class="section">
+
+      <div class="container">
+
+        <h2>Who Are the End Users?</h2>
+
+        <div class="pill-row" role="list">
+
+          <span class="pill" role="listitem">Students</span>
+
+          <span class="pill" role="listitem">Faculty</span>
+
+          <span class="pill" role="listitem">Admin</span>
+
+          <span class="pill" role="listitem">Public</span>
+
+        </div>
+
+        <div class="cards">
+
+          <article class="card">
+
+            <h3>Primary Users</h3>
+
+            <p>Describe primary personas and their goals.</p>
+
+          </article>
+
+          <article class="card">
+
+            <h3>Secondary Users</h3>
+
+            <p>Describe secondary personas and edge cases.</p>
+
+          </article>
+
+          <article class="card">
+
+            <h3>Stakeholders</h3>
+
+            <p>Decision-makers, sponsors, or maintainers.</p>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- TOOLS & TECHNOLOGIES -->
+
+    <section id="tools" class="section alt">
+
+      <div class="container">
+
+        <h2>Tools & Technologies</h2>
+
+        <div class="tech-grid">
+
+          <div class="tech">HTML</div>
+
+          <div class="tech">CSS</div>
+
+          <div class="tech">JavaScript</div>
+
+          <div class="tech">Framework</div>
+
+          <div class="tech">Database</div>
+
+          <div class="tech">Cloud/DevOps</div>
+
+        </div>
+
+        <p class="muted">
+
+          Replace or add items as needed (e.g., React, Node.js, Flask, MongoDB, MySQL, Docker, AWS).
+
+        </p>
+
+      </div>
+
+    </section>
+
+    <!-- DESIGN & LAYOUT -->
+
+    <section id="design" class="section">
+
+      <div class="container grid-2">
+
+        <div>
+
+          <h2>Portfolio Design & Layout</h2>
+
+          <p>
+
+            Explain the information architecture, layout decisions, color system, typography, and accessibility considerations.
+
+          </p>
+
+          <ul class="checklist">
+
+            <li>Grid-based layout with clear hierarchy</li>
+
+            <li>Color contrast & keyboard navigation</li>
+
+            <li>Responsive from mobile to desktop</li>
+
+          </ul>
+
+        </div>
+
+        <figure class="media-card">
+
+          <img src="https://picsum.photos/seed/wireframe/800/600" alt="Wireframe / design layout preview" />
+
+        </figure>
+
+      </div>
+
+    </section>
+
+    <!-- FEATURES -->
+
+    <section id="features" class="section alt">
+
+      <div class="container">
+
+        <h2>Features & Functionality</h2>
+
+        <div class="feature-grid">
+
+          <div class="feature">
+
+            <span class="feature-icon" aria-hidden="true">⚡</span>
+
+            <h3>Core Feature</h3>
+
+            <p>Explain the main capability and its benefit.</p>
+
+          </div>
+
+          <div class="feature">
+
+            <span class="feature-icon" aria-hidden="true">🔐</span>
+
+            <h3>Security</h3>
+
+            <p>Auth, roles, encryption, validation, etc.</p>
+
+          </div>
+
+          <div class="feature">
+
+            <span class="feature-icon" aria-hidden="true">📈</span>
+
+            <h3>Analytics</h3>
+
+            <p>KPIs, dashboards, usage insights.</p>
+
+          </div>
+
+          <div class="feature">
+
+            <span class="feature-icon" aria-hidden="true">🔄</span>
+
+            <h3>Integration</h3>
+
+            <p>APIs, webhooks, 3rd-party services.</p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- RESULTS & SCREENSHOTS -->
+
+    <section id="results" class="section">
+
+      <div class="container">
+
+        <h2>Results & Screenshots</h2>
+
+        <p>Show real outputs, metrics, and interface screenshots.</p>
+
+        <div class="gallery">
+
+          <!-- Replace with real images or local files -->
+
+          <figure class="gallery-item">
+
+            <img src="https://picsum.photos/seed/s1/800/600" alt="Screenshot 1" />
+
+            <figcaption>Module A</figcaption>
+
+          </figure>
+
+          <figure class="gallery-item">
+
+            <img src="https://picsum.photos/seed/s2/800/600" alt="Screenshot 2" />
+
+            <figcaption>Module B</figcaption>
+
+          </figure>
+
+          <figure class="gallery-item">
+
+            <img src="https://picsum.photos/seed/s3/800/600" alt="Screenshot 3" />
+
+            <figcaption>Module C</figcaption>
+
+          </figure>
+
+        </div>
+
+        <div class="cards kpis">
+
+          <article class="card kpi">
+
+            <h3>Latency</h3>
+
+            <p><strong>120ms</strong> median response</p>
+
+          </article>
+
+          <article class="card kpi">
+
+            <h3>Uptime</h3>
+
+            <p><strong>99.9%</strong> over 30 days</p>
+
+          </article>
+
+          <article class="card kpi">
+
+            <h3>Cost</h3>
+
+            <p><strong>−22%</strong> vs baseline</p>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- CONCLUSION -->
+
+    <section id="conclusion" class="section alt">
+
+      <div class="container">
+
+        <h2>Conclusion</h2>
+
+        <p>
+
+          Summarize outcomes, lessons learned, and next steps. Mention scalability, limitations,
+
+          and roadmap items.
+
+        </p>
+
+        <div class="cta-row">
+
+          <a class="btn primary" href="#contact">View GitHub</a>
+
+          <a class="btn ghost" href="#home">Back to Top</a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- CONTACT / GITHUB -->
+
+    <section id="contact" class="section">
+
+      <div class="container grid-2">
+
+        <div>
+
+          <h2>Contact & Links</h2>
+
+          <p>Have questions or want to collaborate? Reach out!</p>
+
+          <ul class="contact-list">
+
+            <li><strong>Email:</strong> you@example.com</li>
+
+            <li><strong>GitHub:</strong> <a href="#" rel="noopener">github.com/yourname/yourrepo</a></li>
+
+            <li><strong>LinkedIn:</strong> <a href="#" rel="noopener">linkedin.com/in/yourname</a></li>
+
+          </ul>
+
+        </div>
+
+        <form id="contactForm" class="card form-card" aria-labelledby="contactLabel" novalidate>
+
+          <h3 id="contactLabel">Quick Message</h3>
+
+          <div class="form-row">
+
+            <label for="name">Name<span aria-hidden="true">*</span></label>
+
+            <input id="name" name="name" type="text" placeholder="Your name" required />
+
+            <small class="error" aria-live="polite"></small>
+
+          </div>
+
+          <div class="form-row">
+
+            <label for="email">Email<span aria-hidden="true">*</span></label>
+
+            <input id="email" name="email" type="email" placeholder="you@example.com" required />
+
+            <small class="error" aria-live="polite"></small>
+
+          </div>
+
+          <div class="form-row">
+
+            <label for="message">Message<span aria-hidden="true">*</span></label>
+
+            <textarea id="message" name="message" rows="4" placeholder="Write your message" required></textarea>
+
+            <small class="error" aria-live="polite"></small>
+
+          </div>
+
+          <button class="btn primary" type="submit">Send</button>
+
+          <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+
+        </form>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+
+    <div class="container">
+
+      <p>© <span id="year"></span> Your Name — Digital Portfolio</p>
+
+    </div>
+
+  </footer>
+
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
+<!-- partial -->
+  <script  src="./script.js"></script>
+
+</body>
+</html>
